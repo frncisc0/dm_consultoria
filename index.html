@@ -1,916 +1,686 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DM Consultoria — Palestras e consultoria estratégica para o agro | Diego Maia</title>
+<meta name="description" content="Diego Maia, engenheiro agrônomo e palestrante internacional (ECOP 2026, Paraguai). Palestras de vendas e gestão no agro, consultoria com diagnóstico e apoio a quem herdou uma propriedade. Antes da decisão, o diagnóstico.">
+<meta property="og:title" content="DM Consultoria — Antes da decisão, o diagnóstico.">
+<meta property="og:description" content="Palestras e consultoria estratégica para o agronegócio, no Brasil e no Paraguai.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://dmconsultoria.agr.br/assets/img/ecop-cadeira.jpg">
+<meta name="keywords" content="consultoria agronegócio, palestras agro, vendas no agro, gestão no agronegócio, planejamento estratégico agro, governança corporativa rural, Diego Maia, Cultivando Mentes no Agro, eficiência operacional, gestão de pessoas, sucessão familiar rural">
+<meta property="og:site_name" content="DM Consultoria">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://dmconsultoria.agr.br/">
+<meta property="og:image:width" content="1170">
+<meta property="og:image:height" content="780">
+<meta property="og:image:alt" content="Diego Maia palestrando na ECOP 2026, no Paraguai">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DM Consultoria — Antes da decisão, o diagnóstico.">
+<meta name="twitter:description" content="Palestras e consultoria estratégica para o agronegócio, no Brasil e no Paraguai.">
+<meta name="twitter:image" content="https://dmconsultoria.agr.br/assets/img/ecop-cadeira.jpg">
+<meta name="author" content="DM Consultoria">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B3D2E">
+<link rel="canonical" href="https://dmconsultoria.agr.br/">
+<link rel="icon" type="image/png" href="images/icone.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "DM Consultoria",
+  "founder": {"@type": "Person", "name": "Diego Maia", "jobTitle": "Engenheiro Agrônomo, Consultor Estratégico e Palestrante Internacional"},
+  "description": "Consultoria estratégica e palestras para o agronegócio: vendas, gestão, governança, eficiência operacional e desenvolvimento de pessoas, no Brasil e no Paraguai.",
+  "slogan": "Antes da decisão, o diagnóstico.",
+  "areaServed": ["Brasil", "Paraguai"],
+  "url": "https://dmconsultoria.agr.br/",
+  "telephone": "+55 11 93944-3835",
+  "email": "diegomaia@dmconsultoria.agr.br",
+  "sameAs": ["https://www.linkedin.com/in/diegomaiasn", "https://www.instagram.com/diegomaiasn"],
+  "serviceType": ["Palestras de vendas e gestão no agro", "Planejamento Estratégico", "Governança Corporativa", "Desenvolvimento de Mercado", "Eficiência Operacional", "Gestão de Pessoas"]
+}
+</script>
 
-  <link rel="icon" type="image/png" href="images/icone.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B3D2E'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23B08D57' text-anchor='middle'%3EDM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..900;1,8..60,400..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* identidade da palestra ECOP 2026 (PPTX "Do Diagnostico ao Contrato") */
+  --verde-950:#15302A;--verde-900:#0B3D2E;--verde-800:#2E4A3E;--verde-600:#4E6B45;
+  --creme:#EFECE4;--creme-2:#E8E5DC;--papel:#F5F5F2;--tinta:#1C1C1C;--muted:#4E5A4C;
+  --dourado:#B08D57;--dourado-claro:#C9A86A;--dourado-esc:#7A5F33;--salvia:#C9D3C8;--linha:#C9D3C8;
+  --raio:18px;--sombra:0 18px 45px rgba(21,48,42,.16);
+  --fonte:"Carlito",Calibri,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:"Source Serif 4",Cambria,Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;font-family:var(--fonte);color:var(--tinta);background:var(--papel);line-height:1.65;font-size:17px}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--dourado-esc);outline-offset:3px;border-radius:4px}
+header :focus-visible,.dark :focus-visible,.contato :focus-visible,.hero :focus-visible,.tese :focus-visible,footer :focus-visible{outline-color:var(--dourado-claro)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--verde-900);color:#fff;padding:.7rem 1.1rem;z-index:200}
+.skip:focus{left:0}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0 0 .55em;font-weight:650;letter-spacing:0}
+h2{font-size:clamp(2rem,4.4vw,3.1rem)}
+h3{font-size:1.35rem}
+p{margin:0 0 1em}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:800;color:var(--dourado-esc);margin-bottom:1rem;display:flex;align-items:center;gap:.7rem}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--dourado)}
+.lead{font-size:1.14rem;color:var(--muted);max-width:62ch}
+section{padding:clamp(4.2rem,8vw,6.8rem) 0}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.92rem 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .18s,background .18s,color .18s;font-size:1rem}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:#2F6B45;color:#fff}
+.btn-wa:hover{background:#2E4A3E}
+.btn-gold{background:var(--dourado);color:#1C1C1C}
+.btn-gold:hover{background:#C9A86A}
+.btn-ghost{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-dark{border-color:var(--verde-900);color:var(--verde-900)}
+.btn-dark:hover{background:var(--verde-900);color:#fff}
 
-  <title>DM Consultoria</title>
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:100;background:rgba(21,48,42,.94);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgba(176,141,87,.45)}
+header.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.nav{display:flex;align-items:center;gap:1.6rem;min-height:74px}
+.logo{text-decoration:none;display:flex;align-items:center;gap:.75rem;margin-right:auto}
+.logo-mark{width:44px;height:44px;border:1.5px solid var(--dourado);border-radius:10px;display:grid;place-items:center;font-family:var(--display);font-weight:800;color:var(--dourado-claro);font-size:1.05rem}
+.logo b{display:block;font-family:var(--display);font-size:1.12rem;line-height:1.05;letter-spacing:.02em}
+.logo small{display:block;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:#C9D3C8}
+.nav-links{display:flex;gap:1.45rem;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.95rem;color:#EFECE4;padding:.4rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover{color:#fff;border-color:var(--dourado)}
+.nav .btn{padding:.62rem 1.15rem;font-size:.92rem}
+.burger{display:none;background:none;border:1.5px solid rgba(255,255,255,.5);border-radius:10px;color:#fff;width:46px;height:46px;font-size:1.25rem;cursor:pointer}
+
+/* hero */
+.hero{position:relative;background:var(--verde-950);color:#fff;padding:0;overflow:hidden}
+.hero-media{position:absolute;inset:0}
+.hero-media video,.hero-media img{width:100%;height:100%;object-fit:cover;opacity:.62}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(92deg,rgba(11,61,46,.96) 8%,rgba(11,61,46,.82) 46%,rgba(11,61,46,.28) 78%),linear-gradient(0deg,rgba(11,61,46,.85),transparent 45%)}
+.hero-inner{position:relative;z-index:2;padding:clamp(9.5rem,17vh,12rem) 0 clamp(4.5rem,9vh,6.5rem);max-width:820px}
+.badge{display:inline-flex;gap:.5rem;align-items:center;border:1px solid rgba(176,141,87,.75);color:#D8CBB3;border-radius:999px;padding:.42rem 1rem;font-size:.85rem;font-weight:700;letter-spacing:.04em;margin-bottom:1.5rem;background:rgba(21,48,42,.55)}
+.hero h1{font-size:clamp(2.7rem,6.6vw,4.9rem);font-weight:800}
+.hero h1 em{font-style:italic;color:var(--dourado)}
+.hero .sub{font-size:clamp(1.08rem,2vw,1.3rem);color:#EFECE4;max-width:58ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+.hero-proof{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22);font-size:.94rem;color:#C9D3C8}
+.hero-proof b{color:#fff}
+
+/* faixa tese */
+.tese{background:var(--verde-900);color:var(--creme);padding:2.6rem 0;border-block:1px solid rgba(176,141,87,.45)}
+.tese blockquote{margin:0;font-family:var(--display);font-size:clamp(1.45rem,3.2vw,2.25rem);line-height:1.3;text-align:center}
+.tese blockquote em{color:var(--dourado)}
+.tese cite{display:block;text-align:center;margin-top:.8rem;font-family:var(--fonte);font-style:normal;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;color:#C9D3C8}
+
+/* ecop */
+.ecop-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.ecop-photo{border-radius:var(--raio);box-shadow:var(--sombra),0 0 0 1px rgba(176,141,87,.4);width:100%;aspect-ratio:5/4;object-fit:cover;object-position:38% 50%}
+.ecop-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+.ecop-thumbs img{border-radius:14px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.ecop-thumbs .thumb-palco{object-position:50% 50%}
+.ecop-thumbs .thumb-salao{object-position:50% 50%}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:.55rem}
+figure{margin:0}
+.checks{list-style:none;padding:0;margin:1.4rem 0;display:grid;gap:.75rem}
+.checks li{padding-left:2rem;position:relative}
+.checks li::before{content:"✓";position:absolute;left:0;top:0;width:1.35rem;height:1.35rem;border-radius:50%;background:var(--verde-800);color:#D8CBB3;display:grid;place-items:center;font-size:.8rem;font-weight:800}
+
+/* palestras */
+.dark{background:var(--verde-950);color:var(--creme)}
+.dark .lead{color:#C9D3C8}
+.dark .eyebrow,.contato .eyebrow{color:var(--dourado-claro)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;margin-top:2.6rem}
+.card{background:var(--verde-900);border:1px solid rgba(176,141,87,.28);border-radius:var(--raio);padding:2rem}
+.card .tag{font-size:.74rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--dourado-claro)}
+.card p{color:#D9D4C7}
+.card ul{margin:.6rem 0 0;padding-left:1.15rem;color:#D9D4C7}
+.card li{margin-bottom:.35rem}
+.formats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:1.4rem}
+.format{border-top:3px solid var(--dourado);padding-top:1.2rem}
+.format p{color:#C9D3C8;font-size:.97rem}
+.palestras-foot{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;margin-top:2.8rem;background:rgba(176,141,87,.1);border:1px solid rgba(176,141,87,.35);border-radius:var(--raio);padding:1.6rem 1.9rem}
+.palestras-foot p{margin:0;max-width:56ch}
+
+/* palcos recentes */
+.palcos{margin-top:3.4rem}
+.palcos h3{font-size:clamp(1.6rem,3vw,2.1rem)}
+.palcos-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;margin-top:1.8rem}
+.palco{background:var(--verde-900);border:1px solid rgba(176,141,87,.28);border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
+.palco img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.palco .palco-ecop{object-position:38% 50%}
+.palco .palco-instituto{object-position:50% 50%}
+.palco-body{padding:1.7rem 1.9rem 1.9rem;display:flex;flex-direction:column;flex:1}
+.palco .tag{font-size:.74rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--dourado-claro)}
+.palco p{color:#D9D4C7}
+.palco blockquote{margin:0 0 1.3rem;font-family:var(--display);font-size:1.22rem;line-height:1.4;color:var(--creme);border-left:4px solid var(--dourado);padding-left:1rem}
+.palco .btn{margin-top:auto;align-self:flex-start}
+
+/* vídeos verticais */
+.phones{display:flex;gap:clamp(1.2rem,4vw,3rem);justify-content:center;flex-wrap:wrap;margin-top:2.8rem}
+.phone{width:min(270px,78vw)}
+.phone-frame{border:10px solid #1C1C1C;border-radius:38px;overflow:hidden;box-shadow:var(--sombra);aspect-ratio:9/16;background:#000}
+.phone video{width:100%;height:100%;object-fit:cover}
+.phone figcaption{text-align:center}
+.dark figcaption{color:#C9D3C8}
+
+/* consultoria */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:2.8rem;counter-reset:passo}
+.step{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:1.9rem 1.6rem;position:relative}
+.step::before{counter-increment:passo;content:counter(passo,decimal-leading-zero);font-family:var(--display);font-size:2.4rem;font-weight:800;color:var(--dourado);display:block;line-height:1;margin-bottom:1rem}
+.step p{color:var(--muted);font-size:.97rem;margin:0}
+.frentes{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:3rem}
+.frente{border-top:3px solid var(--verde-600);padding-top:1rem}
+.frente h3{font-size:1.08rem}
+.frente p{font-size:.92rem;color:var(--muted)}
+
+/* herdeiro */
+.herdeiro{background:linear-gradient(180deg,var(--creme-2),var(--creme))}
+.herdeiro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.perguntas{display:grid;gap:1rem}
+.pergunta{background:var(--papel);border-left:5px solid var(--dourado);border-radius:0 14px 14px 0;padding:1.25rem 1.5rem;box-shadow:0 8px 24px rgba(21,48,42,.08)}
+.pergunta b{font-family:var(--display);font-size:1.18rem;display:block;margin-bottom:.25rem}
+.pergunta p{margin:0;color:var(--muted);font-size:.96rem}
+
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.sobre-photo{border-radius:var(--raio);box-shadow:var(--sombra),0 0 0 1px rgba(176,141,87,.4);aspect-ratio:5/4;object-fit:cover;width:100%;object-position:32% 50%}
+.quote{font-family:var(--display);font-size:1.45rem;line-height:1.4;border-left:4px solid var(--dourado);padding-left:1.3rem;margin:1.8rem 0}
+.trajetoria{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:0}
+.trajetoria li{display:grid;grid-template-columns:130px 1fr;gap:1.2rem;padding:1.05rem 0;border-top:1px solid var(--linha)}
+.trajetoria .quando{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--dourado-esc);padding-top:.3rem}
+.trajetoria p{margin:0;color:var(--muted);font-size:.97rem}
+.empresas{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.1rem}
+.empresas span{border:1px solid var(--linha);background:#fff;border-radius:999px;padding:.38rem .95rem;font-weight:600;font-size:.9rem}
+
+/* cultivando + depoimentos + insights */
+.pilares{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:2.6rem}
+.pilar{background:var(--verde-900);border:1px solid rgba(176,141,87,.25);border-radius:var(--raio);padding:1.7rem}
+.pilar p{color:#D9D4C7;font-size:.95rem;margin:0}
+.depo{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2.6rem}
+.depo blockquote{margin:0;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:2rem;font-family:var(--display);font-size:1.22rem;line-height:1.5}
+.depo figcaption{margin-top:1.1rem;font-family:var(--fonte);font-weight:700;color:var(--verde-800)}
+.insights{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.6rem}
+.insight{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:1.9rem}
+.insight .tag{font-size:.74rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--dourado-esc)}
+.insight p{color:var(--muted);font-size:.97rem;margin:0}
+
+/* contato */
+.contato{background:var(--verde-950);color:#fff;text-align:center}
+.contato .eyebrow{justify-content:center}
+.contato .eyebrow::after{content:"";width:34px;height:2px;background:var(--dourado)}
+.contato h2{max-width:22ch;margin-inline:auto}
+.contato .lead{color:#C9D3C8;margin-inline:auto}
+.contato-cta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2.2rem}
+.contato .fone{margin-top:1.6rem;color:#C9D3C8}
+.contato .fone a{color:#fff;font-weight:700;text-decoration:none}
+footer{background:#0B3D2E;color:#C9D3C8;padding:2.4rem 0;font-size:.92rem;border-top:1px solid rgba(176,141,87,.45)}
+.foot{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;align-items:center;justify-content:space-between}
+footer a{color:#EFECE4;text-decoration:none}
+footer a:hover{text-decoration:underline}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:90;background:#2F6B45;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:.85rem 1.3rem;box-shadow:0 12px 30px rgba(0,0,0,.3);display:inline-flex;gap:.5rem;align-items:center}
+.wa-float:hover{background:#2E4A3E}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .ecop-grid,.herdeiro-grid,.sobre-grid{grid-template-columns:1fr}
+  .steps,.pilares{grid-template-columns:repeat(2,1fr)}
+  .frentes{grid-template-columns:repeat(2,1fr)}
+  .formats,.insights{grid-template-columns:1fr}
+  .nav-links{position:absolute;top:74px;left:0;right:0;background:var(--verde-950);flex-direction:column;padding:1.2rem 4%;gap:1rem;display:none;border-top:1px solid rgba(255,255,255,.15)}
+  .nav-links.open{display:flex}
+  .burger{display:grid;place-items:center}
+  .nav .btn{display:none}
+}
+@media (max-width:700px){
+  .hero-media video,.hero-media img{object-position:60% 50%}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .cards,.depo,.steps,.pilares,.frentes,.palcos-grid{grid-template-columns:1fr}
+  .trajetoria li{grid-template-columns:1fr;gap:.25rem}
+  .hero-cta .btn{width:100%;justify-content:center}
+  .wa-float{padding:.8rem 1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* formulário de contato (Web3Forms, preservado do site anterior) */
+.contact-form{max-width:560px;margin:2.6rem auto 0;text-align:left;display:grid;gap:1rem}
+.contact-form .fg{display:grid;gap:.35rem}
+.contact-form label{font-weight:700;font-size:.95rem;color:#EFECE4}
+.contact-form input,.contact-form select,.contact-form textarea{font:inherit;color:var(--tinta);background:#F5F5F2;border:1.5px solid rgba(176,141,87,.55);border-radius:12px;padding:.8rem 1rem;width:100%}
+.contact-form textarea{min-height:120px;resize:vertical}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:3px solid var(--dourado-claro);outline-offset:2px}
+.btn-send{font:inherit;font-weight:800;background:var(--dourado);color:#1C1C1C;border:2px solid transparent;border-radius:999px;padding:.95rem 1.6rem;cursor:pointer;transition:transform .18s,background .18s}
+.btn-send:hover{background:#C9A86A;transform:translateY(-2px)}
+.form-status{min-height:1.4em;color:#C9D3C8;text-align:center;margin:0}
+</style>
 </head>
-  <title>DM Consultoria | Estratégia, Governança e Agronegócio</title>
-
-  <meta name="description"
-  content="Consultoria estratégica para produtores rurais, agroindústrias, cooperativas e famílias empresárias.">
-
-<meta name="keywords"
-  content="consultoria agronegócio, planejamento estratégico agro, governança corporativa rural, Diego Maia, Cultivando Mentes no Agro, eficiência operacional, gestão pessoas" />
-
-<meta property="og:title" content="DM Consultoria | Estratégia para o Agronegócio" />
-<meta property="og:description" content="Cuidando do patrimônio, das decisões e das pessoas do Agro." />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="DM Consultoria" />
-<meta property="og:locale" content="pt_BR" />
-<meta property="og:url" content="https://dmconsultoria.agr.br/" />
-<meta property="og:image" content="https://dmconsultoria.agr.br/images/og-image.png" />
-<meta property="og:image:width" content="1365" />
-<meta property="og:image:height" content="768" />
-<meta property="og:image:alt" content="DM Consultoria | Estratégia para o Agronegócio" />
-
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="DM Consultoria | Estratégia para o Agronegócio" />
-<meta name="twitter:description" content="Cuidando do patrimônio, das decisões e das pessoas do Agro." />
-<meta name="twitter:image" content="https://dmconsultoria.agr.br/images/og-image.png" />
-
-<meta name="author" content="DM Consultoria" />
-<meta name="robots" content="index,follow,max-image-preview:large" />
-<meta name="theme-color" content="#0B3D2E" />
-
-<link rel="canonical" href="https://dmconsultoria.agr.br/" />
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600&display=swap"
-    rel="stylesheet" />
-
-  <link rel="stylesheet" href="css/styles.css" />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "DM Consultoria",
-    "founder": {
-      "@type": "Person",
-      "name": "Diego Maia",
-      "jobTitle": "Engenheiro Agrônomo e Consultor Estratégico"
-    },
-    "description": "Consultoria estratégica para o agronegócio, governança, eficiência operacional, desenvolvimento de mercado e gestão de pessoas.",
-    "slogan": "Cuidando do patrimônio, das decisões e das pessoas do Agro.",
-    "areaServed": "Brasil",
-    "url": "https://www.dmconsultoria.agr.br/",
-    "telephone": "+55 11 93944-3835",
-    "email": "diegomaia@dmconsultoria.agr.br",
-    "sameAs": [
-      "https://www.linkedin.com/in/diegomaiasn",
-      "https://www.instagram.com/diegomaiasn"
-    ],
-    "serviceType": [
-      "Planejamento Estratégico",
-      "Governança Corporativa",
-      "Desenvolvimento de Mercado",
-      "Eficiência Operacional",
-      "Gestão de Pessoas"
-    ]
-  }
-  </script>
-
-</head>
-
 <body>
-  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- ══ NAV ══ -->
-  <nav id="nav">
-    <div class="container">
-      <div class="nav-inner">
+<header id="topo">
+  <div class="wrap nav">
+    <a class="logo" href="#inicio" aria-label="DM Consultoria — início">
+      <span class="logo-mark" aria-hidden="true">DM</span>
+      <span><b>DM Consultoria</b><small>Diego Maia · Agro</small></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <ul class="nav-links" id="menu">
+        <li><a href="#palestras">Palestras</a></li>
+        <li><a href="#consultoria">Consultoria</a></li>
+        <li><a href="#herdeiro">Herdou uma terra?</a></li>
+        <li><a href="#sobre">Quem é Diego</a></li>
+        <li><a href="#insights">Insights</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-gold" href="https://wa.me/5511939443835?text=Ol%C3%A1%2C%20Diego!%20Vim%20pelo%20site%20da%20DM%20Consultoria%20e%20quero%20conversar." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">☰</button>
+  </div>
+</header>
 
-        <a href="#hero" class="nav-brand" aria-label="DM Consultoria – início">
-          <img src="images/logo_verde1.png" alt="DM Consultoria" class="logo-dm">
-        </a>
+<main id="conteudo">
+<!-- HERO -->
+<section class="hero" id="inicio" aria-label="Apresentação">
+  <div class="hero-media" aria-hidden="true">
+    <video autoplay muted loop playsinline poster="assets/img/hero-poster.jpg" preload="metadata">
+      <source src="assets/video/hero-ecop.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="wrap hero-inner">
+    <p class="badge">🎤 Palestrante internacional · ECOP 2026 — Paraguai</p>
+    <h1>Antes da decisão, <em>o diagnóstico.</em></h1>
+    <p class="sub">Você foca no que faz de melhor: produzir com excelência. A DM Consultoria cuida da <strong>estratégia</strong>, da gestão e dos resultados — cuidando do patrimônio, das decisões e das pessoas do agro.</p>
+    <div class="hero-cta">
+      <a class="btn btn-wa" href="https://wa.me/5511939443835?text=Ol%C3%A1%2C%20Diego!%20Quero%20conversar%20sobre%20uma%20palestra%20ou%20consultoria." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn btn-ghost" href="#palestras">Ver palestras ↓</a>
+    </div>
+    <div class="hero-proof">
+      <span><b>Engenheiro agrônomo</b> e consultor estratégico</span>
+      <span>Atuação no <b>Brasil e no Paraguai</b></span>
+      <span>Palestras · Consultoria · Sucessão</span>
+    </div>
+  </div>
+</section>
 
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#quem-somos">Quem Somos</a></li>
-          <li><a href="#para-quem">Quem Atendemos</a></li>
-          <li><a href="#areas">Áreas</a></li>
-          <li><a href="#cultivando">Cultivando Mentes</a></li>
-          <li><a href="#autoridade">Autoridade</a></li>
-          <li><a href="#blog">Blog</a></li>
-          <li><a href="#contato">Contato</a></li>
+<div class="tese">
+  <div class="wrap">
+    <blockquote>“O produto abre a porteira, mas é o <em>cuidado com o cliente</em> que fecha o contrato.”</blockquote>
+    <cite>Diego Maia — tese da palestra “Vendas no agro”</cite>
+  </div>
+</div>
+
+<!-- ECOP -->
+<section id="ecop" aria-labelledby="ecop-titulo">
+  <div class="wrap ecop-grid">
+    <figure class="reveal">
+      <picture>
+        <source srcset="assets/img/ecop-cadeira.webp" type="image/webp">
+        <img class="ecop-photo" src="assets/img/ecop-cadeira.jpg" width="1170" height="780" alt="Diego Maia de chapéu no palco da ECOP 2026, ao lado da cadeira vazia, com banner ECOP Gold ao fundo" fetchpriority="high">
+      </picture>
+      <figcaption>Diego Maia no palco da ECOP 2026, no Paraguai — ao lado da “cadeira vazia”, símbolo de quem decide do outro lado.</figcaption>
+      <div class="ecop-thumbs">
+        <picture><source srcset="assets/img/ecop-palco-sm.webp" type="image/webp"><img class="thumb-palco" src="assets/img/ecop-palco.jpg" width="1170" height="780" loading="lazy" alt="Palco e plateia da ECOP 2026 durante a palestra, com slide dos três atos ao fundo"></picture>
+        <picture><source srcset="assets/img/ecop-salao-sm.webp" type="image/webp"><img class="thumb-salao" src="assets/img/ecop-salao.jpg" width="780" height="780" loading="lazy" alt="Salão aberto da ECOP 2026 com o público acompanhando a programação"></picture>
+      </div>
+    </figure>
+    <div class="reveal">
+      <p class="eyebrow">Prova de palco · Paraguai</p>
+      <h2 id="ecop-titulo">Palestra internacional na ECOP 2026</h2>
+      <p class="lead">A convite da YTL, Diego levou ao Paraguai a palestra <strong>“Do diagnóstico ao contrato”</strong> — vendas, gestão e decisão no agro para quem produz, vende e lidera no campo.</p>
+      <ul class="checks">
+        <li>Conteúdo construído para a realidade de quem decide na fazenda e na empresa</li>
+        <li>A “cadeira vazia” no palco: o cliente, a família e o herdeiro no centro da conversa</li>
+        <li>Experiência de palco internacional, em português e espanhol</li>
+      </ul>
+      <p>Quer essa conversa no seu evento, congresso ou time comercial?</p>
+      <a class="btn btn-dark" href="#palestras">Conhecer as palestras</a>
+    </div>
+  </div>
+</section>
+
+<!-- PALESTRAS -->
+<section class="dark" id="palestras" aria-labelledby="palestras-titulo">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Palestras</p>
+      <h2 id="palestras-titulo">Palestras que movem quem decide no agro</h2>
+      <p class="lead">Temas diretos, linguagem de campo e tese clara — para eventos, congressos, cooperativas, associações e times comerciais, no Brasil e no Paraguai.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <p class="tag">Tema principal</p>
+        <h3>Vendas no agro: do contato ao contrato</h3>
+        <p>Produto se copia, preço se iguala — confiança, não. Como transformar relacionamento em contrato sem empurrar produto: diagnóstico do cliente, conta feita junto e cuidado o ano inteiro.</p>
+        <ul>
+          <li>Para times comerciais, distribuidores e empresas de insumos</li>
+          <li>Para eventos e congressos do setor</li>
         </ul>
-
-        <a href="#contato" class="nav-cta">Conversar com Diego</a>
-
-        <button class="nav-ham" id="navHam" type="button" aria-label="Abrir menu" aria-controls="navLinks"
-          aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-
-      </div>
+      </article>
+      <article class="card reveal">
+        <p class="tag">Gestão</p>
+        <h3>O papel do engenheiro agrônomo na gestão</h3>
+        <p>O agrônomo que só entende de lavoura perde espaço. O que entende de gestão, pessoas e decisão vira peça estratégica da fazenda e da empresa.</p>
+        <ul>
+          <li>Três pilares do agrônomo-gestor: diagnóstico, gestão e governança</li>
+          <li>Indicadores que toda propriedade deveria conhecer — custo por saca, margem por talhão, fluxo de caixa</li>
+          <li>Para profissionais do agro, estudantes e empresas que formam lideranças técnicas</li>
+        </ul>
+      </article>
     </div>
-  </nav>
+    <div class="formats">
+      <div class="format reveal"><h3>Eventos e congressos</h3><p>Palestra de palco para plateias do agro e da sociedade civil, com abertura e fechamento pensados para gerar conversa — e contratação.</p></div>
+      <div class="format reveal"><h3>Times comerciais</h3><p>Encontro com a equipe de vendas para alinhar abordagem, diagnóstico do cliente e relacionamento de longo prazo.</p></div>
+      <div class="format reveal"><h3>Cooperativas e associações</h3><p>Conteúdo para cooperados, produtores e famílias empresárias sobre gestão, sucessão e decisão.</p></div>
+    </div>
 
-
-  <!-- ══ HERO ══ -->
-  <main id="conteudo">
-    <section id="hero" aria-label="Início">
-      <div class="hero-bg" id="heroBg"></div>
-
-      <div class="container hero-content">
-        <p class="hero-tag">Consultoria Estratégica para o Agronegócio</p>
-        <h1 class="hero-h1">
-          Cuidando do patrimônio,<br>
-          das decisões<br>
-          e as pessoas do agro.
-        </h1>
-        <p class="hero-sub">
-          Você foca no que faz de melhor: produzir com excelência.<br> A DM cuida da esratégia, da gestão e dos
-          resultados.
-        </p>
-        <div class="hero-ctas">
-          <a href="#contato" class="btn-prim">Agendar uma conversa</a>
-          <a href="#quem-somos" class="btn-ghost">
-            Conheça a história
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M5 12h14M12 5l7 7-7 7" />
-            </svg>
-          </a>
-        </div>
+    <div class="palcos">
+      <div class="reveal">
+        <p class="eyebrow">Palcos recentes</p>
+        <h3>Do Paraguai a São Paulo, a mesma tese</h3>
+        <p class="lead">Vendas e gestão, provadas em palco — fora e dentro do Brasil.</p>
       </div>
-
-      <div class="hero-manifesto" aria-hidden="true">
-        <p>Estratégia &nbsp;·&nbsp; Gestão &nbsp;·&nbsp; Pessoas &nbsp;·&nbsp; Resultados</p>
-      </div>
-    </section>
-
-
-    <!-- ══ FRASE INSTITUCIONAL (substitui strip numérico) ══ -->
-    <div class="inst-band" role="complementary">
-      <div class="container">
-        <div class="inst-band-inner" data-rev="up">
-          <p>
-            Experiência construída entre <em>campo, agroindústria e gestão,</em><br>
-            visão estratégica formada de dentro para fora do setor.
-          </p>
-        </div>
+      <div class="palcos-grid">
+        <article class="palco reveal">
+          <picture><source srcset="assets/img/ecop-cadeira.webp" type="image/webp"><img class="palco-ecop" src="assets/img/ecop-cadeira.jpg" width="1170" height="780" loading="lazy" alt="Diego Maia de chapéu no palco da ECOP 2026, no Paraguai, ao lado da cadeira vazia"></picture>
+          <div class="palco-body">
+            <p class="tag">🇵🇾 ECOP 2026 · Paraguai · Palestra internacional</p>
+            <h3>Do diagnóstico ao contrato</h3>
+            <p>A convite da YTL, Diego falou sobre vendas no agro para o time da ECOP: como o diagnóstico do cliente transforma relacionamento em contrato.</p>
+            <blockquote>“O produto abre a porteira, mas é o cuidado com o cliente que fecha o contrato.”</blockquote>
+            <a class="btn btn-ghost" href="#ecop">Ver a palestra no Paraguai</a>
+          </div>
+        </article>
+        <article class="palco reveal">
+          <picture><source srcset="assets/img/instituto-capa.webp" type="image/webp"><img class="palco-instituto" src="assets/img/instituto-capa.jpg" width="1280" height="719" loading="lazy" alt="Capa da apresentação de Diego Maia no Instituto de Engenharia: O papel do engenheiro agrônomo na gestão do agronegócio, São Paulo, 11/11/2026"></picture>
+          <div class="palco-body">
+            <p class="tag">🇧🇷 Instituto de Engenharia · São Paulo · 11/11/2026</p>
+            <h3>O papel do engenheiro agrônomo na gestão do agronegócio</h3>
+            <p>Na palestra de Diego no Instituto de Engenharia, o caminho do técnico da lavoura ao parceiro de gestão: diagnóstico, indicadores e governança para decidir melhor.</p>
+            <blockquote>“Técnica produz safra. Gestão produz futuro. Não é apenas sobre ter mais. É sobre decidir melhor.”</blockquote>
+            <a class="btn btn-gold" href="https://www.youtube.com/watch?v=DAlFRrYW4is&amp;t=289s" target="_blank" rel="noopener">▶ Assistir à palestra</a>
+          </div>
+        </article>
       </div>
     </div>
 
-
-    <!-- ══ QUEM SOMOS ══ -->
-    <section id="quem-somos" class="s-white" aria-label="Quem somos">
-      <div class="container">
-        <div class="qs-grid">
-          <div class="qs-portrait" data-rev="left">
-            <div class="qs-frame-outer" aria-hidden="true"></div>
-            <div class="qs-frame-inner" aria-hidden="true"></div>
-            <div class="qs-photo">
-              <img src="images/profile_Diego.jpeg"
-                alt="Diego Maia — Fundador da DM Consultoria, Engenheiro Agrônomo e Consultor Estratégico no Agronegócio"
-                style="width:100%;height:100%;object-fit:cover;object-position:center top;filter:brightness(.96) contrast(1.04) saturate(.92);" />
-            </div>
-            <div class="qs-badge">
-              <div class="b-n">Diego Maia</div>
-              <div class="b-t">Fundador</div>
-            </div>
-          </div>
-
-          <div class="qs-copy" data-rev="right">
-            <div class="qs-copy" data-rev="right">
-            <span class="eyebrow">Quem Somos</span>
-            <span class="hr-gold"></span>
-
-            <h2>Do campo<br><em>às decisões que moldam</em><br> o futuro do agro.</h2>
-
-            <p>Filho do agro e nascido na zona rural de Entre Rios de Minas(MG), Diego Maia construiu sua trajetória
-              unindo vivência prática no campo, formação em <strong>Engenharia Agronômica</strong> e atuação estratégica
-              em empresas de referência do setor.</p>
-
-            <p>Sua experiência conecta produção, gestão e desenvolvimento de negócios, permitindo uma visão ampla dos
-              desafios enfrentados por produtores rurais, agroindústrias e empresas familiares do agronegócio.</p>
-
-            <p>Ao longo da carreira, participou de projetos ligados a planejamento estratégico, governança corporativa,
-              eficiência operacional e desenvolvimento de mercado em importantes grupos sucroenergéticos:</p>
-
-            <div class="co-tags" role="list" aria-label="Empresas onde atuou">
-              <span class="co-tag" role="listitem">BP Bunge</span>
-              <span class="co-tag" role="listitem">Grupo Moreno</span>
-              <span class="co-tag" role="listitem">São Manoel</span>
-              <span class="co-tag" role="listitem">Colombo</span>
-              <span class="co-tag" role="listitem">Cond. Agrícola Santa Isabel</span>
-            </div>
-
-            <p>Hoje, através da DM Consultoria, ajuda empresas e famílias do agro a transformar preocupações em
-              estratégia, fortalecendo decisões, processos e pessoas para construir resultados sustentáveis no longo
-              prazo.</p>
-
-            <blockquote class="qs-quote">
-              "Não é apenas sobre ter mais. É sobre decidir melhor."
-              <cite>— Diego Maia &nbsp;·&nbsp; Fundador e Engenheiro Agrônomo</cite>
-            </blockquote>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ══ FILOSOFIA ══ -->
-    <section id="filosofia" class="s-dark" aria-label="Nossa filosofia">
-      <div class="container">
-        <div class="fil-wrap" data-rev="up">
-          <span class="eyebrow" style="text-align:center;">Nossa Filosofia</span>
-          <div class="fil-rule" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <path d="M12 3C8 3 5 9 7 16c2 4 5 6 5 6s3-2 5-6c2-7-1-13-5-13z" stroke="#B08D57" stroke-width="1.2" />
-              <path d="M10 17C9 14 9 10 12 5" stroke="#B08D57" stroke-width=".8" opacity=".5" />
-            </svg>
-          </div>
-          <blockquote class="fil-quote">
-            O que antes era uma <mark>fazenda</mark>, hoje é uma <mark>empresa</mark>.
-          </blockquote>
-          <p class="fil-body">O verdadeiro crescimento acontece quando o patrimônio construído ao longo dos anos encontra direção, organização e propósito. É assim que empresas evoluem,
-            famílias se fortalecem e legados permanecem.</p>
-          <div class="fil-pillars">
-            <div class="fil-p">
-              <div class="fp-i"><svg viewBox="0 0 24 24">
-                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-                </svg></div>
-              <div class="fp-n">Patrimônio</div>
-              <div class="fp-d">Preservar e valorizar o que foi construído.</div>
-            </div>
-            <div class="fil-p">
-              <div class="fp-i"><svg viewBox="0 0 24 24">
-                  <circle cx="12" cy="12" r="10" />
-                  <path d="M12 8v4l3 3" />
-                </svg></div>
-              <div class="fp-n">Decisões</div>
-              <div class="fp-d">Escolhas mais seguras para o presente e o futuro.</div>
-            </div>
-            <div class="fil-p">
-              <div class="fp-i"><svg viewBox="0 0 24 24">
-                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
-                  <circle cx="9" cy="7" r="4" />
-                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
-                </svg></div>
-              <div class="fp-n">Pessoas</div>
-              <div class="fp-d">Desenvolver lideranças e fortalecer relações.</div>
-            </div>
-            <div class="fil-p">
-              <div class="fp-i"><svg viewBox="0 0 24 24">
-                  <path d="M3 3v18h18" />
-                  <path d="M7 16l4-4 4 4 6-6" />
-                </svg></div>
-              <div class="fp-n">Legado</div>
-              <div class="fp-d">Construir valor que permaneça ao longo das gerações.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ══ CULTIVANDO MENTES — antes dos diferenciais ══ -->
-    <section id="cultivando" class="s-ouro" aria-label="Cultivando Mentes no Agro">
-      <div class="container">
-        <div class="cult-grid">
-          <div class="cult-copy" data-rev="left">
-            <span class="eyebrow">Iniciativa do Fundador</span>
-            <span class="hr-gold"></span>
-            <h2>Cultivando Mentes<br>no Agro</h2>
-            <p>Porque por trás de toda empresa existe uma pessoa. Por trás de toda decisão existe uma história. E por trás de todo legado existe uma mente que escolheu seguir em frente.</p>
-            <p>O Cultivando Mentes no Agro nasceu da convicção de que resultados consistentes começam nas pessoas. Líderes mais conscientes tomam decisões melhores, constroem equipes mais fortes e preparam negócios para atravessar gerações.</p>
-            <p>Mais do que uma iniciativa, é um compromisso com o desenvolvimento humano, a liderança e a construção de relações que fortalecem empresas, famílias e o futuro do agronegócio.</p>
-          </div>
-          <div class="cult-cards" data-rev="right">
-            <div class="cult-card">
-              <div class="cc-t">Bem-estar</div>
-              <div class="cc-b">Cuidar das pessoas para fortalecer decisões, relações e resultados duradouros.</div>
-            </div>
-            <div class="cult-card">
-              <div class="cc-t">Liderança</div>
-              <div class="cc-b">Desenvolver líderes preparados para orientar, inspirar e construir confiança.
-              </div>
-            </div>
-            <div class="cult-card">
-              <div class="cc-t">Desenvolvimento Humano</div>
-              <div class="cc-b">Estimular crescimento pessoal e profissional alinhado aos desafios do agro</div>
-            </div>
-            <div class="cult-card">
-              <div class="cc-t">Legado</div>
-              <div class="cc-b">Preparar pessoas, famílias e empresas para construir valor ao longo das gerações.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ══ O AGRO QUE CONHECEMOS ══ -->
-    <section id="agro-que-conhecemos" aria-label="O Agro que conhecemos">
-      <div class="agro-bg" aria-hidden="true"></div>
-      <div class="container">
-        <div class="agro-content">
-          <div class="agro-text" data-rev="left">
-            <span class="eyebrow" style="color:var(--ouro);">
-              O Agro que Conhecemos
-            </span>
-            <span class="hr-gold"></span>
-            <h2>
-              Conhecemos o agro<br>
-              <em>além da porteira.</em>
-            </h2>
-            <p>
-              Conhecemos os desafios do campo, as exigências da gestão e a responsabilidade de quem precisa decidir
-              todos os dias. É essa visão integrada que nos permite transformar experiência em direção, organização
-              e crescimento para o negócio.
-            </p>
-          </div>
-
-          <div class="agro-pillars" data-rev="right">
-            <div class="agro-pillar">
-              <div class="ap-dot"></div>
-              <div class="ap-label">Campo</div>
-              <div class="ap-desc">Vivência e realidade</div>
-            </div>
-            <div class="agro-pillar">
-              <div class="ap-dot"></div>
-              <div class="ap-label">Agroindústria</div>
-              <div class="ap-desc">Eficiência e evolução</div>
-            </div>
-            <div class="agro-pillar">
-              <div class="ap-dot"></div>
-              <div class="ap-label">Governança</div>
-              <div class="ap-desc">Organização e continuidade</div>
-            </div>
-            <div class="agro-pillar">
-              <div class="ap-dot"></div>
-              <div class="ap-label">Mercado</div>
-              <div class="ap-desc">Relacionamento e crescimento</div>
-            </div>
-            <div class="agro-pillar">
-              <div class="ap-dot"></div>
-              <div class="ap-label">Pessoas</div>
-              <div class="ap-desc">Liderança e legado</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ══ ÁREAS DE ATUAÇÃO ══ -->
-   <section id="areas" class="s-white" aria-label="Áreas de atuação">
-      <div class="container">
-        <div class="ar-head" data-rev="up">
-          <span class="eyebrow">Áreas de Atuação</span>
-          <span class="hr-gold"></span>
-          <h2>Cinco frentes.<br>Um único propósito.</h2>
-        </div>
-        <div class="ar-grid">
-          <div class="ar-card" data-rev="up">
-            <div class="ar-n">I</div>
-            <div class="ar-sep"></div>
-            <h3 class="ar-t">Direção Estratégica</h3>
-            <p class="ar-b">Ajudamos a definir prioridades, organizar objetivos e construir caminhos
-               claros para o crescimento sustentável do negócio.</p>
-          </div>
-          <div class="ar-card" data-rev="up">
-            <div class="ar-n">II</div>
-            <div class="ar-sep"></div>
-            <h3 class="ar-t">Estrutura e Governança</h3>
-            <p class="ar-b">Criamos bases sólidas para decisões mais seguras, protegendo o patrimônio e fortalecendo a continuidade do negócio ao longo das gerações.</p>
-          </div>
-          <div class="ar-card" data-rev="up">
-            <div class="ar-n">III</div>
-            <div class="ar-sep"></div>
-            <h3 class="ar-t">Mercado e crescimento</h3>
-            <p class="ar-b">Conectamos conhecimento técnico e visão de mercado para identificar oportunidades, fortalecer relacionamentos e gerar valor de longo prazo.</p>
-          </div>
-          <div class="ar-card" data-rev="up">
-            <div class="ar-n">IV</div>
-            <div class="ar-sep"></div>
-            <h3 class="ar-t">Gestão e Eficiência</h3>
-            <p class="ar-b">Transformamos informações em decisões, organizando processos e indicadores que aumentam a eficiência e a previsibilidade da operação.</p>
-          </div>
-          <div class="ar-card" data-rev="up">
-            <div class="ar-n">V</div>
-            <div class="ar-sep"></div>
-            <h3 class="ar-t">Pessoas e Liderança</h3>
-            <p class="ar-b">Desenvolvemos lideranças, fortalecemos equipes e alinhamos pessoas ao propósito do negócio, com clareza em decisões seguras.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ══ PARA QUEM É — NOVA SEÇÃO ══ -->
-    <section id="para-quem" aria-label="A quem atendemos">
-      <div class="container">
-        <div class="pq-head" data-rev="up">
-          <span class="eyebrow" style="display:block;text-align:center;margin-bottom:1rem;">A Quem Atendemos</span>
-          <span class="hr-gold hr-gold-c"></span>
-          <h2>Você se reconhece<br>aqui dentro?</h2>
-          <p>A DM Consultoria atua ao lado de empresas, produtores e famílias que entendem que crescimento, organização e legado são construídos com visão de longo prazo.</p>
-        </div>
-        <div class="pq-grid">
-          <div class="pq-card" data-rev="up">
-            <div class="pq-icon">
-              <svg viewBox="0 0 24 24">
-                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
-                <polyline points="9 22 9 12 15 12 15 22" />
-              </svg>
-            </div>
-            <h3 class="pq-title">Produtores Rurais</h3>
-            <p class="pq-body">Produtores que desejam fortalecer a gestão, tomar decisões com mais segurança e preparar o futuro do negócio.</p>
-          </div>
-          <div class="pq-card" data-rev="up">
-            <div class="pq-icon">
-              <svg viewBox="0 0 24 24">
-                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
-              </svg>
-            </div>
-            <h3 class="pq-title">Famílias Empresárias</h3>
-            <p class="pq-body">Famílias que buscam organizar a sucessão, alinhar gerações e preservar o legado construído ao longo dos anos.</p>
-          </div>
-          <div class="pq-card" data-rev="up">
-            <div class="pq-icon">
-              <svg viewBox="0 0 24 24">
-                <rect x="2" y="3" width="20" height="14" rx="2" />
-                <line x1="8" y1="21" x2="16" y2="21" />
-                <line x1="12" y1="17" x2="12" y2="21" />
-              </svg>
-            </div>
-            <h3 class="pq-title">Agroindústrias</h3>
-            <p class="pq-body">Empresas que desejam evoluir sua gestão, aumentar eficiência e crescer com organização e visão de longo prazo.</p>
-          </div>
-          <div class="pq-card" data-rev="up">
-            <div class="pq-icon">
-              <svg viewBox="0 0 24 24">
-                <circle cx="12" cy="12" r="10" />
-                <line x1="2" y1="12" x2="22" y2="12" />
-                <path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20" />
-              </svg>
-            </div>
-            <h3 class="pq-title">Cooperativas</h3>
-            <p class="pq-body">Organizações que investem em liderança, governança e desenvolvimento para fortalecer seus cooperados.</p>
-          </div>
-          <div class="pq-card" data-rev="up">
-            <div class="pq-icon">
-              <svg viewBox="0 0 24 24">
-                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-              </svg>
-            </div>
-            <h3 class="pq-title">Empresas de Insumos</h3>
-            <p class="pq-body">Empresas que buscam ampliar relacionamentos, gerar valor ao cliente e fortalecer sua presença no mercado..</p>
-          </div>
-          <div class="pq-card" data-rev="up">
-            <div class="pq-icon">
-              <svg viewBox="0 0 24 24">
-                <path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
-              </svg>
-            </div>
-            <h3 class="pq-title">Distribuidores</h3>
-            <p class="pq-body">Negócios que desejam crescer com estratégia, eficiência e posicionamento sólido no agronegócio.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ══ DIFERENCIAIS ══ -->
-    <section id="diferenciais" class="s-dark" aria-label="Diferenciais">
-      <div class="container">
-        <div class="dif-grid">
-          <div class="dif-vis" data-rev="left">
-            <img src="images/profile_Diego2.png" alt="Diego Maia em campo" class="dif-photo">
-          </div>
-
-          <div class="dif-copy" data-rev="right">
-            <span class="eyebrow">Por que a DM</span>
-            <span class="hr-gold"></span>
-            <h2>Enxergamos o todo<br><em>para fortalecer cada parte.</em></h2>
-            <ul class="dif-list">
-              <li class="dif-row">
-                <div class="dif-ico"><svg viewBox="0 0 24 24">
-                    <path d="M12 2C7 2 4 8 6 15c2 3 5 5 6 5s4-2 6-5c2-7-1-13-6-13z" />
-                  </svg></div>
-                <div>
-                  <div class="dif-l">Experiência que nasce da realidade</div>
-                  <p class="dif-d">Formação agronômica aplicada em usinas sucroenergéticas e grupos agroindustriais de
-                    grande porte. Diego conhece o cheiro da terra e fala a língua do conselho.</p>
-                </div>
-              </li>
-              <li class="dif-row">
-                <div class="dif-ico"><svg viewBox="0 0 24 24">
-                    <circle cx="12" cy="12" r="3" />
-                    <path
-                      d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
-                  </svg></div>
-                <div>
-                  <div class="dif-l">Cada negócio é único</div>
-                  <p class="dif-d">Acreditamos que soluções eficazes começam pela escuta, pela compreensão da realidade e pelo respeito à história de cada empresa.</p>
-                </div>
-              </li>
-              <li class="dif-row">
-                <div class="dif-ico"><svg viewBox="0 0 24 24">
-                    <path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z" />
-                    <path d="M6 1v3M10 1v3M14 1v3" />
-                  </svg></div>
-                <div>
-                  <div class="dif-l">Compromisso com a jornada</div>
-                  <p class="dif-d">Mais do que apontar caminhos, caminhamos ao lado de quem busca evoluir, crescer e construir resultados duradouros.</p>
-                </div>
-              </li>
-              <li class="dif-row">
-                <div class="dif-ico"><svg viewBox="0 0 24 24">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                  </svg></div>
-                <div>
-                  <div class="dif-l">Construção de legado</div>
-                  <p class="dif-d">Trabalhamos para fortalecer empresas, pessoas e famílias que desejam construir valor e atravessar gerações com propósito.</p>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ══ RESULTADOS ══ -->
-    <section id="resultados" class="s-off" aria-label="Resultados esperados">
-      <div class="container">
-        <div class="res-head" data-rev="up">
-          <span class="eyebrow" style="display:block;text-align:center;margin-bottom:1rem;">O que esperar</span>
-          <span class="hr-gold hr-gold-c"></span>
-          <h2>Transformação que se mede no longo prazo.</h2>
-        </div>
-        <div class="res-grid">
-          <div class="res-card" data-rev="up">
-            <div class="r-i"><svg viewBox="0 0 24 24">
-                <path d="M3 3v18h18" />
-                <path d="M7 16l4-4 4 4 6-6" />
-              </svg></div>
-            <h3 class="r-t">Direção estratégica clara</h3>
-            <p class="r-b">Decisões tomadas com método, indicadores e critério, uma bússola para momentos de alta
-              pressão e incerteza de mercado.</p>
-          </div>
-          <div class="res-card" data-rev="up">
-            <div class="r-i"><svg viewBox="0 0 24 24">
-                <rect x="2" y="7" width="20" height="14" rx="2" />
-                <path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" />
-                <line x1="12" y1="12" x2="12" y2="16" />
-                <line x1="10" y1="14" x2="14" y2="14" />
-              </svg></div>
-            <h3 class="r-t">Estrutura que protege</h3>
-            <p class="r-b">Governança e processos que preservam décadas de trabalho, e preparam o negócio para o
-              próximo ciclo de crescimento com segurança.</p>
-          </div>
-          <div class="res-card" data-rev="up">
-            <div class="r-i"><svg viewBox="0 0 24 24">
-                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
-              </svg></div>
-            <h3 class="r-t">Pessoas engajadas</h3>
-            <p class="r-b">Lideranças desenvolvidas e cultura alinhada ao propósito, porque o maior ativo do
-              agronegócio são as pessoas que o constroem.</p>
-          </div>
-          <div class="res-card" data-rev="up">
-            <div class="r-i"><svg viewBox="0 0 24 24">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-              </svg></div>
-            <h3 class="r-t">Crescimento sustentável</h3>
-            <p class="r-b">Expansão construída sobre fundações sólidas, evolução consistente que resiste aos ciclos do
-              mercado e da natureza.</p>
-          </div>
-          <div class="res-card" data-rev="up">
-            <div class="r-i"><svg viewBox="0 0 24 24">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20" />
-              </svg></div>
-            <h3 class="r-t">Posicionamento de mercado</h3>
-            <p class="r-b">Diferenciação e presença construídas com consistência, ocupando o espaço que o negócio
-              merece no setor agroindustrial.</p>
-          </div>
-          <div class="res-card" data-rev="up">
-            <div class="r-i"><svg viewBox="0 0 24 24">
-                <path d="M12 2C7 2 4 8 6 15c2 3 5 5 6 5s4-2 6-5c2-7-1-13-6-13z" />
-              </svg></div>
-            <h3 class="r-t">Legado com propósito</h3>
-            <p class="r-b">Um negócio que carrega valor econômico, história e identidade, construído para durar e se
-              renovar a cada geração.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-
-
-    <!-- ══ AUTORIDADE E EXPERIÊNCIA ══ -->
-    <section id="autoridade" class="authority-band" aria-label="Autoridade e experiência">
-      <div class="container">
-        <div class="authority-head" data-rev="up">
-          <span class="eyebrow">Autoridade aplicada</span>
-          <span class="hr-gold"></span>
-          <h2>Experiência que<br><em>se transforma em direção.</h2>
-          <p>Ao longo da trajetória, diferentes vivências no campo, na agroindústria e na gestão contribuíram para construir uma visão ampla dos desafios que moldam o agronegócio.</p>
-        </div>
-        <div class="authority-grid">
-          <article class="authority-card" data-rev="up">
-            <small>Vivência</small>
-            <h3>Campo e Gestão</h3>
-            <p>Experiência construída entre a realidade da produção rural, a dinâmica dos mercados e os desafios da gestão empresarial.</p>
-          </article>
-          <article class="authority-card" data-rev="up">
-            <small>Atuação</small>
-            <h3>Estratégia e Governança</h3>
-            <p>Participação em iniciativas voltadas ao planejamento estratégico, desenvolvimento de mercado, governança e eficiência organizacional.</p>
-          </article>
-          <article class="authority-card" data-rev="up">
-            <small>Propósito</small>
-            <h3>Pessoas e Legado</h3>
-            <p>Convicção de que empresas fortes são construídas quando decisões, pessoas e propósito caminham na mesma direção..</p>
-          </article>
-        </div>
-        <blockquote class="ls-quote">
-        <br>"Conhecimento gera valor quando encontra propósito e aplicação."
-      </blockquote>
-      </div>
-    </section>
-
-    <!-- ══ TIMELINE DIEGO MAIA ══ -->
-    <section id="timeline" class="timeline-section" aria-label="Timeline profissional de Diego Maia">
-      <div class="container">
-        <div class="timeline-layout">
-          <div class="timeline-head" data-rev="left">
-            <span class="eyebrow">Diego Maia</span>
-            <span class="hr-gold"></span>
-            <h2>Uma trajetória moldada por solo, gente e estratégia.</h2>
-          </div>
-          <div class="timeline-list" data-rev="right">
-            <article class="timeline-item">
-              <time>Origem</time>
-              <h3>Raízes no Campo</h3>
-              <p>Nascido e criado na zona rural de Entre Rios de Minas, desenvolveu desde cedo uma conexão genuína com o campo, com as pessoas e com a realidade do agronegócio.</p>
-            </article>
-            <article class="timeline-item">
-              <time>Formação</time>
-              <h3>Engenharia Agronômica</h3>
-              <p> Transformou a vivência prática em conhecimento técnico, construindo uma base sólida para compreender os desafios e as oportunidades do setor.</p>
-            </article>
-            <article class="timeline-item">
-              <time>Experiência</time>
-              <h3>Vivência operacional em grupos do Agro</h3>
-              <p>Experiência em ambientes onde eficiência, pessoas e processos precisam caminhar juntos.</p>
-            </article>
-            <article class="timeline-item">
-              <time>Estratégia</time>
-              <h3>Gestão e Governança</h3>
-              <p>Participou de iniciativas ligadas ao planejamento estratégico, governança corporativa, eficiência operacional e desenvolvimento de mercado.</p>
-            </article>
-            <article class="timeline-item">
-              <time>Hoje</time>
-              <h3>DM Consultoria</h3>
-              <p>Fundou a DM Consultoria com o propósito de fortalecer empresas, famílias e legados do agronegócio por meio de estratégia, pessoas e visão de longo prazo.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ══ PROVAS SOCIAIS ══ -->
-    <section id="depoimentos" class="proof-section" aria-label="Depoimentos e provas sociais">
-      <div class="container">
-        <div class="res-head" data-rev="up">
-          <span class="eyebrow" style="display:block;text-align:center;margin-bottom:1rem;">Confiança</span>
-          <span class="hr-gold hr-gold-c"></span>
-          <h2 style="color:#fff;">Relações fortes começam com escuta e responsabilidade.</h2>
-        </div>
-        <div class="proof-grid">
-          <article class="proof-card" data-rev="up">
-            <blockquote>“A DM nos ajudou a enxergar oportunidades que estavam diante de nós, mas que passavam
-              despercebidas na rotina. O trabalho trouxe clareza, organização e mais segurança para as decisões
-              estratégicas.”
-            </blockquote>
-            <cite>Cliente do Agro · Governança</cite>
-          </article>
-          <article class="proof-card" data-rev="up">
-            <blockquote>“Encontramos uma consultoria que compreende a realidade do campo e traduz desafios complexos em
-              ações práticas. O resultado foi mais alinhamento, visão de longo prazo e confiança para seguir crescendo.”
-            </blockquote>
-            <cite>Empresa Agroindustrial · Estratégia</cite>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ══ BLOG ══ -->
-    <section id="blog" class="blog-section" aria-label="Blog e artigos">
-      <div class="container">
-        <div class="blog-head" data-rev="up">
-          <div>
-            <span class="eyebrow">Leitura estratégica</span>
-            <span class="hr-gold"></span>
-            <h2>Insights para quem precisa decidir.</h2>
-            <p>Reflexões, tendências e análises sobre gestão, liderança, governança e os desafios que moldam o futuro do
-              agronegócio.</p>
-          </div>
-          <div class="section-cta">
-            <a class="btn-outline-dark" href="#contato">Sugerir tema de conversa</a>
-          </div>
-        </div>
-        <div class="blog-grid">
-          <article class="blog-card" data-rev="up">
-            <div class="cat">Governança</div>
-            <h3>Quando a operação cresce mais rápido que a gestão</h3>
-            <p>Processos informais funcionam até certo ponto. Depois disso, a falta de papéis claros, indicadores e
-              rituais de gestão passa a limitar o crescimento do negócio.</p>
-          </article>
-          <article class="blog-card" data-rev="up">
-            <div class="cat">Sucessão Familiar</div>
-            <h3>Legado não se improvisa na próxima geração</h3>
-            <p>A continuidade de um patrimônio exige diálogo, alinhamento de expectativas e preparação das lideranças
-              que conduzirão o negócio nos próximos anos.</p>
-          </article>
-          <article class="blog-card" data-rev="up">
-            <div class="cat">Cultivando Mentes</div>
-            <h3>Saúde mental também é estratégia no Agro</h3>
-            <p>Equipes saudáveis tomam melhores decisões, enfrentam desafios com mais equilíbrio e contribuem para
-              ambientes mais produtivos e sustentáveis.</p>
-          </article>
-        </div>
-        <blockquote class="ls-quote">
-          <br>"Boas decisões começam com boas perguntas."
-        </blockquote>
-      </div>
-    </section>
-
-
-    <!-- ══ CONTATO ══ -->
-    <section id="contato" class="s-dark" aria-label="Contato">
-      <div class="container">
-        <div class="ct-grid">
-          <div class="ct-copy" data-rev="left">
-            <span class="eyebrow">Contato</span>
-            <span class="hr-gold"></span>
-            <h2>Vamos conversar<br><em>sobre o seu negócio.</em></h2>
-            <p>Cada empresa agroindustrial tem uma história única. Queremos ouvir a sua antes de sugerir qualquer
-              solução.</p>
-            <ul class="ct-info">
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path
-                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.5 2.18 2 2 0 012.5.5h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 8.09A16 16 0 0015.91 17l1.45-1.45a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
-                </svg>
-                <a href="tel:+5511939443835">(11) 9 3944-3835</a>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                  <polyline points="22,6 12,13 2,6" />
-                </svg>
-                <a href="mailto:diegomaia@dmconsultoria.agr.br">diegomaia@dmconsultoria.agr.br</a>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
-                  <circle cx="12" cy="10" r="3" />
-                </svg>
-                São Paulo — SP · Atendimento nacional
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
-                  <circle cx="4" cy="4" r="2" />
-                </svg>
-                <a href="https://www.linkedin.com/in/diegomaiasn" target="_blank"
-                  rel="noopener noreferrer">linkedin.com/in/diegomaiasn</a>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                </svg>
-                <a href="https://www.instagram.com/dm_consultoria_agro" target="_blank"
-                  rel="noopener noreferrer">
-                  @dmconsultoria
-                </a>
-              </li>
-              
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                </svg>
-                <a href="https://www.instagram.com/diegomaiasn" target="_blank"
-                  rel="noopener noreferrer">
-                  @diegomaiasn
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-
-            <input type="hidden" name="access_key" value="3cf08229-e1c5-4a65-886a-b8a90d5b58ce">
-
-            <input type="hidden" name="redirect" value="https://dmconsultoria.agr.br/obrigado.html">
-
-            <input type="hidden" name="subject" value="Novo contato - DM Consultoria">
-
-            <input type="hidden" name="from_name" value="Site DM Consultoria">
-
-            <div class="fg">
-              <label for="f-nome">Nome completo</label>
-              <input type="text" id="f-nome" name="nome" placeholder="Seu nome" autocomplete="name" required>
-            </div>
-
-            <div class="fg">
-              <label for="f-whatsapp">WhatsApp</label>
-              <input type="tel" id="f-whatsapp" name="whatsapp" placeholder="(11) 99999-9999" autocomplete="tel"
-                required>
-            </div>
-
-            <div class="fg">
-              <label for="f-email">E-mail</label>
-              <input type="email" id="f-email" name="email" placeholder="seu@email.com.br" autocomplete="email"
-                maxlength="100" required>
-            </div>
-
-            <div class="fg">
-              <label for="f-seg">Segmento do negócio</label>
-              <select id="f-seg" name="segmento" required>
-                <option value="" disabled selected>Selecione uma área</option>
-                <option>Produtor Rural</option>
-                <option>Família Empresária</option>
-                <option>Agroindústria sucroenergética</option>
-                <option>Cooperativa</option>
-                <option>Empresa de Insumos</option>
-                <option>Distribuidor</option>
-                <option>Outro</option>
-              </select>
-            </div>
-
-            <div class="fg">
-              <label for="f-msg">Qual é o seu desafio?</label>
-              <textarea id="f-msg" name="mensagem"
-                placeholder="Conte brevemente sobre o seu objetivo ou o problema que precisa resolver..."></textarea>
-            </div>
-
-            <button class="btn-send" id="btnEnviar" type="submit">
-              Conversar com Diego Maia
-            </button>
-
-            <p class="form-status" id="formStatus" aria-live="polite"></p>
-
-            <input type="checkbox" name="botcheck" style="display:none;">
-
-          </form>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ══ FOOTER ══ -->
-  <footer>
-    <div class="container">
-      <div class="ft-inner">
-        <div class="ft-brand"><b>DM</b> Consultoria &nbsp;·&nbsp; Agronegócio Estratégico</div>
-        <div class="ft-copy">© 2025 DM Consultoria. Todos os direitos reservados.</div>
-      </div>
+    <div class="phones" aria-label="Trechos em vídeo da palestra na ECOP 2026">
+      <figure class="phone reveal">
+        <div class="phone-frame"><video muted loop playsinline preload="none" poster="assets/img/poster-cadeira.jpg" data-autoplay aria-label="Vídeo vertical: Diego no palco da ECOP ao lado da cadeira vazia"><source src="assets/video/vertical-cadeira.mp4" type="video/mp4"></video></div>
+        <figcaption>A cadeira vazia — quem decide do outro lado</figcaption>
+      </figure>
+      <figure class="phone reveal">
+        <div class="phone-frame"><video muted loop playsinline preload="none" poster="assets/img/poster-porteira.jpg" data-autoplay aria-label="Vídeo vertical: trecho da palestra sobre a tese da porteira"><source src="assets/video/vertical-porteira.mp4" type="video/mp4"></video></div>
+        <figcaption>O produto abre a porteira; o cuidado fecha o contrato</figcaption>
+      </figure>
     </div>
-  </footer>
 
+    <div class="palestras-foot reveal">
+      <p><strong>Formato e duração sob medida</strong> para o seu evento e o seu público. Conte a data e o perfil da plateia — a proposta vem em seguida.</p>
+      <a class="btn btn-gold" href="https://wa.me/5511939443835?text=Ol%C3%A1%2C%20Diego!%20Quero%20pedir%20uma%20proposta%20de%20palestra.%20Evento%3A%20%2F%20Data%3A%20%2F%20P%C3%BAblico%3A" target="_blank" rel="noopener">Pedir proposta de palestra</a>
+    </div>
+  </div>
+</section>
 
+<!-- CONSULTORIA -->
+<section id="consultoria" aria-labelledby="consultoria-titulo">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Consultoria estratégica</p>
+      <h2 id="consultoria-titulo">Diagnóstico primeiro. Decisão depois.</h2>
+      <p class="lead">A DM ajuda empresas e famílias do agro a transformar preocupações em estratégia — fortalecendo decisões, processos e pessoas para resultados sustentáveis no longo prazo. O caminho é sempre o mesmo:</p>
+    </div>
+    <div class="steps">
+      <article class="step reveal"><h3>Diagnóstico</h3><p>Entender a propriedade ou o produto como ele está hoje: números, pessoas, rotina e gargalos — sem achismo.</p></article>
+      <article class="step reveal"><h3>Momento e objetivo</h3><p>Onde o negócio está, onde quer chegar e o que a família ou a empresa espera dessa decisão.</p></article>
+      <article class="step reveal"><h3>Proposta</h3><p>Caminhos possíveis, com prós, contras e prioridades claras para decidir com segurança.</p></article>
+      <article class="step reveal"><h3>Plano de ação</h3><p>Passos, responsáveis e acompanhamento para tirar a decisão do papel e colocar em prática.</p></article>
+    </div>
+    <div class="frentes" aria-label="Cinco frentes de atuação">
+      <div class="frente reveal"><h3>Direção estratégica</h3><p>Prioridades e caminhos claros para crescer com sustentabilidade.</p></div>
+      <div class="frente reveal"><h3>Estrutura e governança</h3><p>Bases sólidas para decisões seguras e continuidade entre gerações.</p></div>
+      <div class="frente reveal"><h3>Mercado e crescimento</h3><p>Oportunidades, relacionamentos e valor de longo prazo.</p></div>
+      <div class="frente reveal"><h3>Gestão e eficiência</h3><p>Processos e indicadores que viram previsibilidade.</p></div>
+      <div class="frente reveal"><h3>Pessoas e liderança</h3><p>Lideranças e equipes alinhadas ao propósito do negócio.</p></div>
+    </div>
+    <p style="margin-top:2.6rem" class="reveal"><a class="btn btn-dark" href="https://wa.me/5511939443835?text=Ol%C3%A1%2C%20Diego!%20Quero%20conversar%20sobre%20consultoria%20para%20minha%20propriedade%2Fempresa." target="_blank" rel="noopener">Conversar sobre consultoria</a></p>
+  </div>
+</section>
 
-  <a class="wa-float"
-    href="https://wa.me/5511939443835?text=Ol%C3%A1%2C%20Diego.%20Vim%20pelo%20site%20da%20DM%20Consultoria%20e%20gostaria%20de%20conversar%20sobre%20estrat%C3%A9gia%2C%20governan%C3%A7a%20e%20pessoas%20no%20Agro."
-    target="_blank" rel="noopener noreferrer" aria-label="Conversar com a DM Consultoria pelo WhatsApp">
-    <span class="sr-only">WhatsApp</span>
-    <svg viewBox="0 0 32 32" aria-hidden="true">
-      <path
-        d="M16.04 3.2A12.74 12.74 0 0 0 5.2 22.63L3.6 28.8l6.32-1.55A12.75 12.75 0 1 0 16.04 3.2Zm0 23.15c-2.02 0-3.9-.58-5.5-1.58l-.4-.24-3.74.92 1-3.65-.26-.42a10.35 10.35 0 1 1 8.9 4.97Zm5.68-7.77c-.31-.16-1.84-.9-2.13-1-.28-.1-.49-.16-.7.16-.2.31-.8 1-.98 1.2-.18.2-.36.23-.67.08-.31-.16-1.32-.49-2.52-1.55-.93-.83-1.56-1.86-1.74-2.17-.18-.31-.02-.48.14-.63.14-.14.31-.36.47-.54.16-.18.2-.31.31-.52.1-.2.05-.39-.03-.54-.08-.16-.7-1.69-.95-2.31-.25-.6-.5-.52-.7-.53h-.6c-.2 0-.54.08-.82.39-.28.31-1.08 1.05-1.08 2.57s1.1 2.98 1.26 3.19c.16.2 2.17 3.31 5.25 4.64.73.31 1.3.5 1.75.64.74.23 1.4.2 1.93.12.59-.09 1.84-.75 2.1-1.48.26-.72.26-1.34.18-1.48-.08-.13-.28-.2-.6-.36Z" />
-    </svg>
-  </a>
+<!-- HERDEIRO -->
+<section class="herdeiro" id="herdeiro" aria-labelledby="herdeiro-titulo">
+  <div class="wrap herdeiro-grid">
+    <div class="reveal">
+      <p class="eyebrow">Para quem recebeu uma propriedade</p>
+      <h2 id="herdeiro-titulo">Herdou uma terra? Não decida no escuro.</h2>
+      <p class="lead">Você herdou ou recebeu uma propriedade rural e não sabe o que fazer com ela? A pergunta não é só “o que eu planto?” — é <strong>“o que eu faço com isso que recebi?”</strong></p>
+      <p>Arrendar, vender ou tocar a propriedade são decisões grandes demais para o impulso da partilha. O primeiro passo é entender o momento dela: o que produz, o que deve, o que pode virar. Com diagnóstico na mão, a decisão vira plano.</p>
+      <a class="btn btn-wa" href="https://wa.me/5511939443835?text=Ol%C3%A1%2C%20Diego!%20Herdei%2Frecebi%20uma%20propriedade%20e%20quero%20entender%20o%20pr%C3%B3ximo%20passo." target="_blank" rel="noopener">Quero entender meu próximo passo</a>
+    </div>
+    <div class="perguntas">
+      <div class="pergunta reveal"><b>“Arrendo, vendo ou toco?”</b><p>Comparar os caminhos com números e com a realidade da família — antes de assinar qualquer coisa.</p></div>
+      <div class="pergunta reveal"><b>“Não entendo de agro. E agora?”</b><p>Você não precisa virar produtor da noite para o dia. Precisa de diagnóstico, plano e acompanhamento.</p></div>
+      <div class="pergunta reveal"><b>“E a família, como fica?”</b><p>Sucessão se constrói com diálogo e papéis claros, para o legado atravessar gerações sem virar conflito.</p></div>
+    </div>
+  </div>
+</section>
 
-  <script src="js/main.js" defer></script>
+<!-- SOBRE -->
+<section id="sobre" aria-labelledby="sobre-titulo">
+  <div class="wrap sobre-grid">
+    <figure class="reveal">
+      <picture><source srcset="assets/img/ecop-slide.webp" type="image/webp"><img class="sobre-photo" src="assets/img/ecop-slide.jpg" width="1170" height="780" loading="lazy" alt="Diego Maia apresentando slide sobre o peso do agro no PIB durante a ECOP 2026"></picture>
+      <figcaption>Diego Maia durante a palestra na ECOP 2026, Paraguai.</figcaption>
+    </figure>
+    <div class="reveal">
+      <p class="eyebrow">Quem é Diego</p>
+      <h2 id="sobre-titulo">Do campo às decisões que moldam o futuro do agro</h2>
+      <p>Filho do agro e nascido na zona rural de <strong>Entre Rios de Minas (MG)</strong>, Diego Maia construiu sua trajetória unindo vivência prática no campo, formação em <strong>Engenharia Agronômica</strong> e atuação estratégica em empresas de referência do setor.</p>
+      <p>Ao longo da carreira, participou de projetos ligados a planejamento estratégico, governança corporativa, eficiência operacional e desenvolvimento de mercado em importantes grupos sucroenergéticos:</p>
+      <div class="empresas" aria-label="Grupos citados na trajetória">
+        <span>BP Bunge</span><span>Grupo Moreno</span><span>São Manoel</span><span>Colombo</span><span>Cond. Agrícola Santa Isabel</span>
+      </div>
+      <blockquote class="quote">“Não é apenas sobre ter mais. É sobre decidir melhor.”</blockquote>
+      <ol class="trajetoria">
+        <li><span class="quando">Origem</span><p><strong>Raízes no campo</strong> — nascido e criado na zona rural de Entre Rios de Minas, com conexão genuína com o campo e com as pessoas do agro.</p></li>
+        <li><span class="quando">Formação</span><p><strong>Engenharia Agronômica</strong> — a vivência prática transformada em conhecimento técnico.</p></li>
+        <li><span class="quando">Experiência</span><p><strong>Vivência operacional em grupos do agro</strong> — ambientes onde eficiência, pessoas e processos caminham juntos.</p></li>
+        <li><span class="quando">Estratégia</span><p><strong>Gestão e governança</strong> — planejamento estratégico, governança corporativa, eficiência operacional e desenvolvimento de mercado.</p></li>
+        <li><span class="quando">Hoje</span><p><strong>DM Consultoria e palestras</strong> — fortalecer empresas, famílias e legados do agronegócio, no Brasil e no Paraguai.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- CULTIVANDO MENTES -->
+<section class="dark" id="cultivando" aria-labelledby="cultivando-titulo">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Iniciativa do fundador</p>
+      <h2 id="cultivando-titulo">Cultivando Mentes no Agro</h2>
+      <p class="lead">Por trás de toda empresa existe uma pessoa. Por trás de toda decisão existe uma história. Resultados consistentes começam nas pessoas: líderes mais conscientes tomam decisões melhores, constroem equipes mais fortes e preparam negócios para atravessar gerações.</p>
+    </div>
+    <div class="pilares">
+      <article class="pilar reveal"><h3>Bem-estar</h3><p>Cuidar das pessoas para fortalecer decisões, relações e resultados duradouros.</p></article>
+      <article class="pilar reveal"><h3>Liderança</h3><p>Desenvolver líderes preparados para orientar, inspirar e construir confiança.</p></article>
+      <article class="pilar reveal"><h3>Desenvolvimento humano</h3><p>Crescimento pessoal e profissional alinhado aos desafios do agro.</p></article>
+      <article class="pilar reveal"><h3>Legado</h3><p>Preparar pessoas, famílias e empresas para construir valor ao longo das gerações.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos" aria-labelledby="depo-titulo">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Confiança</p>
+      <h2 id="depo-titulo">Relações fortes começam com escuta e responsabilidade</h2>
+    </div>
+    <div class="depo">
+      <figure class="reveal"><blockquote>“A DM nos ajudou a enxergar oportunidades que estavam diante de nós, mas que passavam despercebidas na rotina. O trabalho trouxe clareza, organização e mais segurança para as decisões estratégicas.”</blockquote><figcaption>Cliente do Agro · Governança</figcaption></figure>
+      <figure class="reveal"><blockquote>“Encontramos uma consultoria que compreende a realidade do campo e traduz desafios complexos em ações práticas. O resultado foi mais alinhamento, visão de longo prazo e confiança para seguir crescendo.”</blockquote><figcaption>Empresa Agroindustrial · Estratégia</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section id="insights" aria-labelledby="insights-titulo" style="background:var(--creme)">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Leitura estratégica</p>
+      <h2 id="insights-titulo">Insights para quem precisa decidir</h2>
+      <p class="lead">Reflexões sobre gestão, liderança, governança e os desafios que moldam o futuro do agronegócio.</p>
+    </div>
+    <div class="insights">
+      <article class="insight reveal"><p class="tag">Governança</p><h3>Quando a operação cresce mais rápido que a gestão</h3><p>Processos informais funcionam até certo ponto. Depois disso, a falta de papéis claros, indicadores e rituais de gestão passa a limitar o crescimento do negócio.</p></article>
+      <article class="insight reveal"><p class="tag">Sucessão familiar</p><h3>Legado não se improvisa na próxima geração</h3><p>A continuidade de um patrimônio exige diálogo, alinhamento de expectativas e preparação das lideranças que conduzirão o negócio nos próximos anos.</p></article>
+      <article class="insight reveal"><p class="tag">Cultivando Mentes</p><h3>Saúde mental também é estratégia no agro</h3><p>Equipes saudáveis tomam melhores decisões, enfrentam desafios com mais equilíbrio e contribuem para ambientes mais produtivos e sustentáveis.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato" aria-labelledby="contato-titulo">
+  <div class="wrap reveal">
+    <p class="eyebrow">Vamos conversar</p>
+    <h2 id="contato-titulo">Boas decisões começam com boas perguntas.</h2>
+    <p class="lead">Palestra para o seu evento, consultoria para a sua empresa ou o próximo passo da propriedade que você herdou — comece pelo diagnóstico.</p>
+    <div class="contato-cta">
+      <a class="btn btn-wa" href="https://wa.me/5511939443835?text=Ol%C3%A1%2C%20Diego!%20Vim%20pelo%20site%20da%20DM%20Consultoria." target="_blank" rel="noopener">WhatsApp · +55 11 93944-3835</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/diegomaiasn/" target="_blank" rel="noopener">Instagram · @diegomaiasn</a>
+    </div>
+    
+    <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="3cf08229-e1c5-4a65-886a-b8a90d5b58ce">
+      <input type="hidden" name="redirect" value="https://dmconsultoria.agr.br/obrigado.html">
+      <input type="hidden" name="subject" value="Novo contato - DM Consultoria">
+      <input type="hidden" name="from_name" value="Site DM Consultoria">
+      <div class="fg">
+        <label for="f-nome">Nome completo</label>
+        <input type="text" id="f-nome" name="nome" placeholder="Seu nome" autocomplete="name" required>
+      </div>
+      <div class="fg">
+        <label for="f-whatsapp">WhatsApp</label>
+        <input type="tel" id="f-whatsapp" name="whatsapp" placeholder="(11) 99999-9999" autocomplete="tel" required>
+      </div>
+      <div class="fg">
+        <label for="f-email">E-mail</label>
+        <input type="email" id="f-email" name="email" placeholder="seu@email.com.br" autocomplete="email" maxlength="100" required>
+      </div>
+      <div class="fg">
+        <label for="f-seg">Segmento do negócio</label>
+        <select id="f-seg" name="segmento" required>
+          <option value="" disabled selected>Selecione uma área</option>
+          <option>Produtor Rural</option>
+          <option>Família Empresária</option>
+          <option>Agroindústria sucroenergética</option>
+          <option>Cooperativa</option>
+          <option>Empresa de Insumos</option>
+          <option>Distribuidor</option>
+          <option>Evento / palestra</option>
+          <option>Outro</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label for="f-msg">Qual é o seu desafio?</label>
+        <textarea id="f-msg" name="mensagem" placeholder="Conte brevemente sobre o seu objetivo ou o problema que precisa resolver..."></textarea>
+      </div>
+      <button class="btn-send" id="btnEnviar" type="submit">Conversar com Diego Maia</button>
+      <p class="form-status" id="formStatus" aria-live="polite"></p>
+      <input type="checkbox" name="botcheck" style="display:none;">
+    </form>
+    <p class="fone">Brasil e Paraguai · Palestras e consultoria para o agronegócio<br><a href="mailto:diegomaia@dmconsultoria.agr.br">diegomaia@dmconsultoria.agr.br</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><strong style="color:#fff;font-family:var(--display)">DM Consultoria</strong> · Diego Maia — Engenheiro Agrônomo, consultor e palestrante</span>
+    <span><a href="#palestras">Palestras</a> · <a href="#consultoria">Consultoria</a> · <a href="#herdeiro">Herdou uma terra?</a> · <a href="#contato">Contato</a></span>
+    <span>© <span id="ano">2026</span> DM Consultoria · Antes da decisão, o diagnóstico.</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511939443835?text=Ol%C3%A1%2C%20Diego!%20Vim%20pelo%20site%20da%20DM%20Consultoria." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">💬 WhatsApp</a>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // menu mobile
+  var burger = document.getElementById("burger"), menu = document.getElementById("menu");
+  burger.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open);
+    burger.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+  });
+  menu.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){ menu.classList.remove("open"); burger.setAttribute("aria-expanded","false"); }
+  });
+
+  // sombra do header
+  var header = document.querySelector("header");
+  addEventListener("scroll", function(){ header.classList.toggle("scrolled", scrollY > 10); }, {passive:true});
+
+  // animações de entrada
+  var els = document.querySelectorAll(".reveal");
+  if(reduced || !("IntersectionObserver" in window)){
+    els.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, {threshold:.12});
+    els.forEach(function(el){ io.observe(el); });
+  }
+
+  // vídeos: só tocam quando visíveis; nunca com reduced-motion
+  var videos = document.querySelectorAll("video");
+  if(reduced){
+    videos.forEach(function(v){ v.removeAttribute("autoplay"); v.pause(); v.controls = true; });
+  } else if("IntersectionObserver" in window){
+    var vio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.play().catch(function(){}); }
+        else { en.target.pause(); }
+      });
+    }, {threshold:.35});
+    videos.forEach(function(v){ vio.observe(v); });
+  }
+
+  // formulário: máscara de WhatsApp e e-mail em minúsculas (preservado do site anterior)
+  var whatsappInput = document.getElementById("f-whatsapp");
+  if(whatsappInput){
+    whatsappInput.addEventListener("input", function(e){
+      var value = e.target.value.replace(/\D/g, "").slice(0, 11);
+      if(value.length > 10) value = value.replace(/^(\d{2})(\d{5})(\d{4})$/, "($1) $2-$3");
+      else if(value.length > 6) value = value.replace(/^(\d{2})(\d{4,5})(\d{0,4})$/, "($1) $2-$3");
+      else if(value.length > 2) value = value.replace(/^(\d{2})(\d+)/, "($1) $2");
+      else if(value.length > 0) value = value.replace(/^(\d*)/, "($1");
+      e.target.value = value;
+    });
+  }
+  var emailInput = document.getElementById("f-email");
+  if(emailInput){
+    emailInput.addEventListener("input", function(){ this.value = this.value.trim().toLowerCase(); });
+  }
+})();
+</script>
 </body>
-
 </html>
